@@ -5,9 +5,9 @@ const result = document.querySelector(".result");
 const optionImages = document.querySelectorAll(".option_image");
 
 const botImages = [
-  "images/rock.png",
-  "images/paper.png",
-  "images/scissors.png",
+  "rock.png",
+  "paper.png",
+  "scissors.png",
 ];
 
 const outcomes = {
@@ -26,8 +26,8 @@ function handleOptionClick(event) {
   const clickedImage = event.currentTarget;
   const clickedIndex = Array.from(optionImages).indexOf(clickedImage);
 
-  userResult.src = "images/rock.png";
-  botResult.src = "images/rock.png";
+  userResult.src = "rock.png";
+  botResult.src = "rock.png";
   result.textContent = "Wait...";
 
   optionImages.forEach((image, index) => {
